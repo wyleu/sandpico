@@ -1,4 +1,4 @@
-from machine import Pin,SoftI2C as I2C
+from machine import Pin, SoftI2C as I2C
 import time
 from utime import sleep
 import i2cEncoderLibV2pico as i2cEncoderLibV2
